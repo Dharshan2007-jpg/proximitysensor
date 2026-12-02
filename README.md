@@ -158,6 +158,12 @@ public class MainActivity extends AppCompatActivity implements SensorEventListen
 ## OUTPUT
 
 
+<img width="1371" height="772" alt="Screenshot 2026-12-02 213827" src="https://github.com/user-attachments/assets/31b64584-7f81-4e6b-b8d0-d3dd6e8fa92a" />
+
+<img width="326" height="722" alt="Screenshot 2026-12-02 213805" src="https://github.com/user-attachments/assets/fae98c4f-8b86-4594-ac65-ce5c3f798927" />
+
+<img width="325" height="731" alt="Screenshot 2026-12-02 213725" src="https://github.com/user-attachments/assets/b00a1e7e-1eab-4f3b-ae5b-023de7bbfe77" />
+
 
 
 ## RESULT
